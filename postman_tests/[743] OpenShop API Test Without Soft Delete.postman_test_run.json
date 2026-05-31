@@ -1,0 +1,671 @@
+{
+	"id": "0552c556-bb0a-43be-a959-36ba376a65d4",
+	"name": "[743] OpenShop API Test Without Soft Delete",
+	"timestamp": "2026-05-31T20:39:58.990Z",
+	"collection_id": "17563538-1958dc0b-8d8e-4ed8-8cdc-22779bce2f1d",
+	"folder_id": 0,
+	"environment_id": "17563538-8abe6e3d-da50-46fc-a791-91e47190e706",
+	"totalPass": 54,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-05-31T20:39:57.439Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "d73d8b02-a298-4c4c-92c7-2b85a0a9d3e4",
+			"name": "[Mandatory] Adding Products",
+			"url": "http://localhost:8000/products/",
+			"time": 68,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"response status code should have 201 value": true,
+				"response Content-Type header should have application/json value": true,
+				"response body should an object": true,
+				"response body should have correct property and value": true
+			},
+			"testPassFailCounts": {
+				"response status code should have 201 value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response Content-Type header should have application/json value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should have correct property and value": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				68
+			],
+			"allTests": [
+				{
+					"response status code should have 201 value": true,
+					"response Content-Type header should have application/json value": true,
+					"response body should an object": true,
+					"response body should have correct property and value": true
+				}
+			]
+		},
+		{
+			"id": "9aff1e98-f40c-4acd-81ca-1665fc6bba0c",
+			"name": "[Mandatory] Getting All Products",
+			"url": "http://localhost:8000/products/",
+			"time": 11,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"response status code should have 200 value": true,
+				"response Content-Type header should have application/json value": true,
+				"response body should an object": true,
+				"response body should have the correct property and value": true,
+				"response body data should have a products array and contain at least 1 item": true
+			},
+			"testPassFailCounts": {
+				"response status code should have 200 value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response Content-Type header should have application/json value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should have the correct property and value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body data should have a products array and contain at least 1 item": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				11
+			],
+			"allTests": [
+				{
+					"response status code should have 200 value": true,
+					"response Content-Type header should have application/json value": true,
+					"response body should an object": true,
+					"response body should have the correct property and value": true,
+					"response body data should have a products array and contain at least 1 item": true
+				}
+			]
+		},
+		{
+			"id": "90aa102a-025a-484e-a578-c9c7b62fd9d4",
+			"name": "[Optional] Getting Specified Product",
+			"url": "http://localhost:8000/products/ce33176f-274f-4982-8b1e-6546716a149e/",
+			"time": 47,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"response status code should have 200 value": true,
+				"response Content-Type header should have application/json value": true,
+				"response body should be an object": true,
+				"response body should have the correct property and value": true,
+				"response body should contain product object": true,
+				"product object should contain correct value for id, title, body, and tags property": true
+			},
+			"testPassFailCounts": {
+				"response status code should have 200 value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response Content-Type header should have application/json value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should be an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should have the correct property and value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should contain product object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"product object should contain correct value for id, title, body, and tags property": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				47
+			],
+			"allTests": [
+				{
+					"response status code should have 200 value": true,
+					"response Content-Type header should have application/json value": true,
+					"response body should be an object": true,
+					"response body should have the correct property and value": true,
+					"response body should contain product object": true,
+					"product object should contain correct value for id, title, body, and tags property": true
+				}
+			]
+		},
+		{
+			"id": "05306731-921b-44dc-aba5-147a3c934b5b",
+			"name": "[Mandatory] Update Product",
+			"url": "http://localhost:8000/products/ce33176f-274f-4982-8b1e-6546716a149e/",
+			"time": 57,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"response status code should have 200 value": true,
+				"response Content-Type header should have application/json value": true,
+				"response body should be an object": true,
+				"response body should have correct property and value": true,
+				"when request the updated product": true,
+				"then the updated product should contain the latest data": true
+			},
+			"testPassFailCounts": {
+				"response status code should have 200 value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response Content-Type header should have application/json value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should be an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should have correct property and value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"when request the updated product": {
+					"pass": 1,
+					"fail": 0
+				},
+				"then the updated product should contain the latest data": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				57
+			],
+			"allTests": [
+				{
+					"response status code should have 200 value": true,
+					"response Content-Type header should have application/json value": true,
+					"response body should be an object": true,
+					"response body should have correct property and value": true,
+					"when request the updated product": true,
+					"then the updated product should contain the latest data": true
+				}
+			]
+		},
+		{
+			"id": "cd2578b7-be96-411b-8c7c-03d5b4534ddd",
+			"name": "[Mandatory] Getting Product By Name",
+			"url": "http://localhost:8000/products?name=Java",
+			"time": 8,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"status code should be 200": true,
+				"response header Content-Type should be application/json": true,
+				"response body should be an object": true,
+				"response body object should have correct property and value": true
+			},
+			"testPassFailCounts": {
+				"status code should be 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response header Content-Type should be application/json": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should be an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body object should have correct property and value": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				8
+			],
+			"allTests": [
+				{
+					"status code should be 200": true,
+					"response header Content-Type should be application/json": true,
+					"response body should be an object": true,
+					"response body object should have correct property and value": true
+				}
+			]
+		},
+		{
+			"id": "86d72af3-9659-44b2-812f-d75ce1e13e1d",
+			"name": "[Optional] Adding Product with Invalid Data",
+			"url": "http://localhost:8000/products/",
+			"time": 47,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"response status code should have 400 value": true,
+				"response Content-Type header should have application/json value": true,
+				"response body should an object": true
+			},
+			"testPassFailCounts": {
+				"response status code should have 400 value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response Content-Type header should have application/json value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should an object": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				47
+			],
+			"allTests": [
+				{
+					"response status code should have 400 value": true,
+					"response Content-Type header should have application/json value": true,
+					"response body should an object": true
+				}
+			]
+		},
+		{
+			"id": "870fdf79-4a34-451c-a89e-3abc58069f05",
+			"name": "[Optional] Getting Specified Product with Not Found Product",
+			"url": "http://localhost:8000/products/e7640250-b51e-45f0-bd2f-f91c2c6db46a/",
+			"time": 47,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"response status code should have 404 value": true,
+				"response Content-Type header should have application/json value": true,
+				"response body should be an object": true,
+				"response body should have the correct property and value": true
+			},
+			"testPassFailCounts": {
+				"response status code should have 404 value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response Content-Type header should have application/json value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should be an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should have the correct property and value": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				47
+			],
+			"allTests": [
+				{
+					"response status code should have 404 value": true,
+					"response Content-Type header should have application/json value": true,
+					"response body should be an object": true,
+					"response body should have the correct property and value": true
+				}
+			]
+		},
+		{
+			"id": "b791ea26-0bff-42a5-a06a-4f99c21a707b",
+			"name": "[Optional] Getting Product By Name (case-insensitive)",
+			"url": "http://localhost:8000/products?name=baju",
+			"time": 6,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"status code should be 200": true,
+				"response header Content-Type should be application/json": true,
+				"response body should be an object": true,
+				"response body object should have correct property and value": true
+			},
+			"testPassFailCounts": {
+				"status code should be 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response header Content-Type should be application/json": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should be an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body object should have correct property and value": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				6
+			],
+			"allTests": [
+				{
+					"status code should be 200": true,
+					"response header Content-Type should be application/json": true,
+					"response body should be an object": true,
+					"response body object should have correct property and value": true
+				}
+			]
+		},
+		{
+			"id": "0bb1ebc0-82cd-49d0-a8f7-4f763bf0c413",
+			"name": "[Optional] Getting Product By Location",
+			"url": "http://localhost:8000/products?location=Jakarta",
+			"time": 6,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"status code should be 200": true,
+				"response header Content-Type should be application/json": true,
+				"response body should be an object": true,
+				"response body object should have correct property and value": true
+			},
+			"testPassFailCounts": {
+				"status code should be 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response header Content-Type should be application/json": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should be an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body object should have correct property and value": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				6
+			],
+			"allTests": [
+				{
+					"status code should be 200": true,
+					"response header Content-Type should be application/json": true,
+					"response body should be an object": true,
+					"response body object should have correct property and value": true
+				}
+			]
+		},
+		{
+			"id": "0598f472-7881-491f-a7ac-9abd884c00e2",
+			"name": "[Optional] Getting Product By Location (case-insensitive)",
+			"url": "http://localhost:8000/products?location=jakarta",
+			"time": 7,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"status code should be 200": true,
+				"response header Content-Type should be application/json": true,
+				"response body should be an object": true,
+				"response body object should have correct property and value": true
+			},
+			"testPassFailCounts": {
+				"status code should be 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response header Content-Type should be application/json": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should be an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body object should have correct property and value": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				7
+			],
+			"allTests": [
+				{
+					"status code should be 200": true,
+					"response header Content-Type should be application/json": true,
+					"response body should be an object": true,
+					"response body object should have correct property and value": true
+				}
+			]
+		},
+		{
+			"id": "266e2007-7453-4893-8164-1657a505577f",
+			"name": "[Optional] Update Product with Invalid Data",
+			"url": "http://localhost:8000/products/ce33176f-274f-4982-8b1e-6546716a149e/",
+			"time": 46,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"response status code should have 400 value": true,
+				"response Content-Type header should have application/json value": true,
+				"response body should an object": true
+			},
+			"testPassFailCounts": {
+				"response status code should have 400 value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response Content-Type header should have application/json value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should an object": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				46
+			],
+			"allTests": [
+				{
+					"response status code should have 400 value": true,
+					"response Content-Type header should have application/json value": true,
+					"response body should an object": true
+				}
+			]
+		},
+		{
+			"id": "a9e37dfb-58e1-4867-80e2-738d6ac711f2",
+			"name": "[Mandatory] Delete Product with Valid Product",
+			"url": "http://localhost:8000/products/ce33176f-274f-4982-8b1e-6546716a149e/",
+			"time": 63,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {
+				"response status code should have 204 value": true,
+				"when request the deleted product": true,
+				"the deleted product should be not found": true
+			},
+			"testPassFailCounts": {
+				"response status code should have 204 value": {
+					"pass": 1,
+					"fail": 0
+				},
+				"when request the deleted product": {
+					"pass": 1,
+					"fail": 0
+				},
+				"the deleted product should be not found": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				63
+			],
+			"allTests": [
+				{
+					"response status code should have 204 value": true,
+					"when request the deleted product": true,
+					"the deleted product should be not found": true
+				}
+			]
+		},
+		{
+			"id": "80f2adbf-468d-4ad7-ba8b-63af23aebff7",
+			"name": "[Optional] Delete Product with Not Found Product",
+			"url": "http://localhost:8000/products/e7640250-b51e-45f0-bd2f-f91c2c6db46d/",
+			"time": 47,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"status code should be 404": true,
+				"response header Content-Type should be application/json": true,
+				"response body should be an object": true,
+				"response body should have correct property and value": true
+			},
+			"testPassFailCounts": {
+				"status code should be 404": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response header Content-Type should be application/json": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should be an object": {
+					"pass": 1,
+					"fail": 0
+				},
+				"response body should have correct property and value": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				47
+			],
+			"allTests": [
+				{
+					"status code should be 404": true,
+					"response header Content-Type should be application/json": true,
+					"response body should be an object": true,
+					"response body should have correct property and value": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 460,
+	"collection": {
+		"requests": [
+			{
+				"id": "d73d8b02-a298-4c4c-92c7-2b85a0a9d3e4",
+				"method": "POST"
+			},
+			{
+				"id": "9aff1e98-f40c-4acd-81ca-1665fc6bba0c",
+				"method": "GET"
+			},
+			{
+				"id": "90aa102a-025a-484e-a578-c9c7b62fd9d4",
+				"method": "GET"
+			},
+			{
+				"id": "05306731-921b-44dc-aba5-147a3c934b5b",
+				"method": "PUT"
+			},
+			{
+				"id": "cd2578b7-be96-411b-8c7c-03d5b4534ddd",
+				"method": "GET"
+			},
+			{
+				"id": "86d72af3-9659-44b2-812f-d75ce1e13e1d",
+				"method": "POST"
+			},
+			{
+				"id": "870fdf79-4a34-451c-a89e-3abc58069f05",
+				"method": "GET"
+			},
+			{
+				"id": "b791ea26-0bff-42a5-a06a-4f99c21a707b",
+				"method": "GET"
+			},
+			{
+				"id": "0bb1ebc0-82cd-49d0-a8f7-4f763bf0c413",
+				"method": "GET"
+			},
+			{
+				"id": "0598f472-7881-491f-a7ac-9abd884c00e2",
+				"method": "GET"
+			},
+			{
+				"id": "266e2007-7453-4893-8164-1657a505577f",
+				"method": "PUT"
+			},
+			{
+				"id": "a9e37dfb-58e1-4867-80e2-738d6ac711f2",
+				"method": "DELETE"
+			},
+			{
+				"id": "80f2adbf-468d-4ad7-ba8b-63af23aebff7",
+				"method": "DELETE"
+			}
+		]
+	}
+}
